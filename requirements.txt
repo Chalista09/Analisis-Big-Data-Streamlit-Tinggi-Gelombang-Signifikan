@@ -1,7 +1,7 @@
 streamlit
 pandas
 numpy
-scikit-learn
+scikit-learn==1.7.2
 joblib==1.5.3
 tensorflow
-matplotlib
+keras==3.15.1
