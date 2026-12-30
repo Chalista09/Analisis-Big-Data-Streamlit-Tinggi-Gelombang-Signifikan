@@ -1,7 +1,8 @@
+
 streamlit
 pandas
-numpy==1.26.4
+numpy
 scikit-learn
 joblib==1.5.3
-tensorflow==2.15.1
+tensorflow==2.22.0
 matplotlib
